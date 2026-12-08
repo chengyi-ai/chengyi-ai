@@ -25,6 +25,8 @@
 
 - **[Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins)** [![GitHub stars](https://img.shields.io/github/stars/hashgraph-online/awesome-ai-plugins?style=flat&color=gold)](https://github.com/hashgraph-online/awesome-ai-plugins) - 把 native-subtitle-quote-image 加进了 Agent Skills 列表（[#1284](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1284)）
 
+### Contributions
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chengyi-ai/chengyi-ai/output/github-snake-dark.svg">
   <img alt="贡献贪吃蛇" src="https://raw.githubusercontent.com/chengyi-ai/chengyi-ai/output/github-snake.svg">
