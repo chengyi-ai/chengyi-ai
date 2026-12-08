@@ -21,6 +21,10 @@
 - **[cy-carousel-skill](https://github.com/chengyi-ai/cy-carousel-skill)** [![GitHub stars](https://img.shields.io/github/stars/chengyi-ai/cy-carousel-skill?style=flat&color=gold)](https://github.com/chengyi-ai/cy-carousel-skill) - 给一个选题，做成封面＋10 页的图文轮播
 - **[douyin-image-post-scheduler](https://github.com/chengyi-ai/douyin-image-post-scheduler)** [![GitHub stars](https://img.shields.io/github/stars/chengyi-ai/douyin-image-post-scheduler?style=flat&color=gold)](https://github.com/chengyi-ai/douyin-image-post-scheduler) - 抖音图文批量排期、定时发布、发布后核验
 
+### Contributing to
+
+- **[Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins)** [![GitHub stars](https://img.shields.io/github/stars/hashgraph-online/awesome-ai-plugins?style=flat&color=gold)](https://github.com/hashgraph-online/awesome-ai-plugins) - 把 native-subtitle-quote-image 加进了 Agent Skills 列表（[#1284](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1284)）
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chengyi-ai/chengyi-ai/output/github-snake-dark.svg">
   <img alt="贡献贪吃蛇" src="https://raw.githubusercontent.com/chengyi-ai/chengyi-ai/output/github-snake.svg">
