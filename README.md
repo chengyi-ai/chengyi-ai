@@ -17,9 +17,9 @@
 
 ### Projects
 
-- **[native-subtitle-quote-image](https://github.com/chengyi-ai/native-subtitle-quote-image)** [![GitHub stars](https://img.shields.io/github/stars/chengyi-ai/native-subtitle-quote-image?style=flat&color=gold)](https://github.com/chengyi-ai/native-subtitle-quote-image) - 保留视频原生字幕，精确取帧，拼成 3:4 社交长图
-- **[cy-carousel-skill](https://github.com/chengyi-ai/cy-carousel-skill)** [![GitHub stars](https://img.shields.io/github/stars/chengyi-ai/cy-carousel-skill?style=flat&color=gold)](https://github.com/chengyi-ai/cy-carousel-skill) - 给一个选题，做成封面＋10 页的图文轮播
-- **[douyin-image-post-scheduler](https://github.com/chengyi-ai/douyin-image-post-scheduler)** [![GitHub stars](https://img.shields.io/github/stars/chengyi-ai/douyin-image-post-scheduler?style=flat&color=gold)](https://github.com/chengyi-ai/douyin-image-post-scheduler) - 抖音图文批量排期、定时发布、发布后核验
+- **[native-subtitle-quote-image](https://github.com/chengyi-ai/native-subtitle-quote-image)** [![GitHub stars](https://img.shields.io/github/stars/chengyi-ai/native-subtitle-quote-image?style=flat&color=gold)](https://github.com/chengyi-ai/native-subtitle-quote-image) - 视频字幕长图 Agent Skill：台词定位、精确取帧、拼图与逐张质检；原生字幕直接取自画面像素，不做 OCR 重绘
+- **[cy-carousel-skill](https://github.com/chengyi-ai/cy-carousel-skill)** [![GitHub stars](https://img.shields.io/github/stars/chengyi-ai/cy-carousel-skill?style=flat&color=gold)](https://github.com/chengyi-ai/cy-carousel-skill) - 图文轮播 Agent Skill：选题、一手出处查证、开放授权素材、逐页排版与自动检查，交付封面＋10 页及来源清单
+- **[douyin-image-post-scheduler](https://github.com/chengyi-ai/douyin-image-post-scheduler)** [![GitHub stars](https://img.shields.io/github/stars/chengyi-ai/douyin-image-post-scheduler?style=flat&color=gold)](https://github.com/chengyi-ai/douyin-image-post-scheduler) - 抖音图文批量发布 Codex Skill：素材校验、可复现排期、有效话题识别，发布前逐条核验，中断后续传不重发
 
 ### Contributing to
 
