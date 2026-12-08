@@ -26,5 +26,5 @@
   <img alt="贡献贪吃蛇" src="https://raw.githubusercontent.com/chengyi-ai/chengyi-ai/output/github-snake.svg">
 </picture>
 
-Follow me on: <a href="https://x.com/ChengYi3629"><img src="https://img.shields.io/badge/@ChengYi3629-000000?style=for-the-badge&logo=x&logoColor=white" height="28" align="absmiddle" alt="X @ChengYi3629"></a> <a href="https://www.xiaohongshu.com/user/profile/648c0e99000000001001f148"><img src="https://img.shields.io/badge/程意-FF2442?style=for-the-badge&logo=xiaohongshu&logoColor=white" height="28" align="absmiddle" alt="小红书 程意"></a> <a href="mailto:chengyi.wks@gmail.com"><img src="https://img.shields.io/badge/chengyi.wks@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28" align="absmiddle" alt="Gmail chengyi.wks@gmail.com"></a>
+Follow me on: [![X @ChengYi3629](https://img.shields.io/badge/X-@ChengYi3629-000000?style=flat&logo=x&logoColor=white)](https://x.com/ChengYi3629) [![小红书 程意](https://img.shields.io/badge/小红书-程意-FF2442?style=flat&logo=xiaohongshu&logoColor=white)](https://www.xiaohongshu.com/user/profile/648c0e99000000001001f148) [![Email chengyi.wks@gmail.com](https://img.shields.io/badge/Email-chengyi.wks@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:chengyi.wks@gmail.com)
 
