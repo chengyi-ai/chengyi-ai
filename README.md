@@ -34,5 +34,5 @@
 
 ### Follow Me
 
-[![X @ChengYi3629](https://img.shields.io/badge/X-@ChengYi3629-000000?style=flat&logo=x&logoColor=white)](https://x.com/ChengYi3629) [![小红书 程意](https://img.shields.io/badge/小红书-程意-FF2442?style=flat&logo=xiaohongshu&logoColor=white)](https://www.xiaohongshu.com/user/profile/648c0e99000000001001f148) [![Email chengyi.wks@gmail.com](https://img.shields.io/badge/Email-chengyi.wks@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:chengyi.wks@gmail.com)
+[![X @ChengYi3629](https://img.shields.io/badge/-@ChengYi3629-000000?style=flat&logo=x&logoColor=white)](https://x.com/ChengYi3629) [![小红书 程意](https://img.shields.io/badge/-程意-FF2442?style=flat&logo=xiaohongshu&logoColor=white)](https://www.xiaohongshu.com/user/profile/648c0e99000000001001f148) [![Email chengyi.wks@gmail.com](https://img.shields.io/badge/-chengyi.wks@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:chengyi.wks@gmail.com)
 
